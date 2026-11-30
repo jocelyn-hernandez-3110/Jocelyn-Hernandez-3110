@@ -31,13 +31,6 @@
 <p data-importer="text" align="left">🤝 Habilidades blandas<br><br>- **Pensamiento analítico:** capacidad para observar, investigar y encontrar soluciones.<br>- **Adaptabilidad:** disposición para aprender nuevas herramientas y tecnologías.<br>- **Resiliencia:** perseverancia ante problemas y desafíos técnicos.<br>- **Disciplina:** compromiso con mis objetivos y aprendizaje continuo.<br>- **Trabajo en equipo:** colaboración, comunicación y disposición para compartir conocimientos.<br>- **Autonomía:** iniciativa para investigar y desarrollar soluciones.<br>- **Organización:** planificación y seguimiento de objetivos.</p>
 
 ###
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
-
-###
 
 ###
 
